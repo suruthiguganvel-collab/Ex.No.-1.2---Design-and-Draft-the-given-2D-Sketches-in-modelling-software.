@@ -2,80 +2,52 @@
 # DATE:19/10/2026
 
 ## AIM
- To create a 3D model from given orthographic projection."
-Detailed Explanation: The primary objective of this lab exercise is to convert 2D orthographic engineering drawings—such as the Front View, Top View, and Side View—into a complete, accurate 3D solid model using computer-aided design software.
-Through this process, designers learn how to sketch 2D profiles based on structural blueprint and transform them into functional 3D parts using tools like extrusion.
+To create and draft given 2D engineering sketch using Autodesk Fusion by applying sketching tools, geometric constraints, dimensions, mirror and trim operations.
  
 ## REQUIREMENTS
-1.Autodesk Fusion 360: The core cloud-based Computer-Aided Design (CAD) software utilized for sketching, 3D modeling, and engineering design.
-2.Windows 10: The minimum required operating system environment needed to run the Fusion 360 application smoothly and reliably.
-3.16 GB of RAM: High-performance memory capacity required to handle complex 3D graphics and rendering operations (integrated graphics with 1 GB VRAM or more is strongly recommended).
-4.Internet Connection: A stable broadband connection with a download speed of 2.5 Mbps or faster, and an upload speed of 500 Kbps or faster to support cloud saving and workspace syncing.
- 
+1. Autodesk fusion 360.
+2. Windows 10.
+3. 16 GB of RAM (integrated graphics recommend 2 GB or more.)
+4. 2.5 Mbps or faster download;500 Kbps or faster upload.
+
  ## PROCEDURE
- LINE (Centerlines, tangents, offsets)
- <img width="937" height="675" alt="image" src="https://github.com/user-attachments/assets/4547a19f-b589-4a2f-8bc5-7eb54d323502" />
+1.First, open Autodesk Fusion and create a new design file. Click on the Create Sketch option available in the toolbar to begin the sketching process.
+<img width="695" height="655" alt="image" src="https://github.com/user-attachments/assets/85d43231-2ae9-48a0-b367-165907b1655a" />
 
-CIRCLE (Center-Radius)
-<img width="1145" height="690" alt="image" src="https://github.com/user-attachments/assets/a12c1ea6-3f99-4264-a9e7-c4a3f1e0a34e" />
+2. After selecting Create Sketch, choose a suitable plane such as the XY, XZ or YZ plane according to the position and shape of the drawing. The selected plane will be displayed on the screen for sketching.
+ <img width="1907" height="886" alt="image" src="https://github.com/user-attachments/assets/9785de8c-bca0-4231-a7cf-ef40503d12dc" />
 
-OFFSET / PARALLEL LINE
-FILLET (Tangent arcs)
-<img width="1082" height="627" alt="image" src="https://github.com/user-attachments/assets/66e4cfea-71c8-480a-8fb6-4848ebabc22a" />
+3. Use the sketching tools available in the toolbar to draw the required shape. Tools such as Line, Circle, Arc, Rectangle, Polygon and other sketch options can be used to create the basic geometry of the drawing.
+<img width="367" height="457" alt="image" src="https://github.com/user-attachments/assets/900e8b49-9044-4b22-8ac3-9dec4e77663d" />
 
-TRIM (Cleaning unwanted lines)
-ARRAY / POLAR ARRAY (Slot creation)
+4.Once the basic shape is created, use the sketch modification tools to make necessary changes to the drawing. Options such as Fillet, Chamfer, Trim, Extend, Break, Sketch Scale, Offset and Move/Copy help to adjust and modify the sketch according to the required shape.
+<img width="272" height="320" alt="image" src="https://github.com/user-attachments/assets/93e33b24-6b84-4477-a40c-5a77770248ee" />
 
-Step 1: Set Up Reference Axes & Base Grid
-1. Draw primary vertical and horizontal centerline axes intersecting at the origin (0, 0).
-2. Offset the main vertical centerline to the left and right by 50\text{ mm} to establish parallel centerlines at x = -50 and x = +50.
-3. Offset the main horizontal centerline up and down by 60\text{ mm} to establish horizontal lines at y = +60 and y = -60.
-4. Mark the 6 outer hole centers:
-Top-left: (-50, 60)
-Top-right: (50, 60)
-Middle-left: (-70, 0) (offset 20\text{ mm} further left from x = -50)
-Middle-right: (70, 0) (offset 20\text{ mm} further right from x = +50)
-Bottom-left: (-50, -60)
-Bottom-right: (50, -60)
-<img width="892" height="790" alt="image" src="https://github.com/user-attachments/assets/c18ca869-4d1e-4a37-b0ee-e7c66b092d7d" />
+5. To check the size and measurements of the sketch, select the Inspect option from the toolbar and choose Measure. Select the required lines, edges or points to view their dimensions. This helps to check whether the sketch has the required measurements.
+<img width="745" height="532" alt="image" src="https://github.com/user-attachments/assets/16e304b3-d941-4321-8141-cde2b50c6cb6" />
 
-Step 2: Draw Central Geometry
-1. From center origin (0, 0):
-Draw the innermost circle with radius R16. Draw concentric reference circles with radii R21, R32, and R40.
-2. Construct the central web pattern:
-Draw vertical parallel offset lines at x = \pm 3 (total gap width 6\text{ mm}) through the center.
-Construct 6 radial slots/spokes within the annular region between R21 and R32.
-<img width="541" height="453" alt="WhatsApp Image 2026-11-15 at 8 35 21 PM" src="https://github.com/user-attachments/assets/1f6b473a-6ed9-4cc4-8959-4d72dcff6736" />
+6. After completing the drawing and making the necessary modifications, click on the Finish Sketch option. This will close the sketching mode and save the completed sketch within the design workspace.
+<img width="647" height="256" alt="image" src="https://github.com/user-attachments/assets/d554bf95-43e9-424a-bf9a-69633ed80166" />
 
-Step 3: Construct Outer Circular Features
-1. Hole Circles: Draw circles of radius R15 at all 6 outer center points.
-2. Outer Bosses:
-At top-left (-50, 60), top-right (50, 60), bottom-left (-50, -60), and bottom-right (50, -60), draw outer arcs of radius R21.
-At middle-left (-70, 0) and middle-right (70, 0), draw outer concentric circles of radius R20.
-<img width="920" height="755" alt="image" src="https://github.com/user-attachments/assets/0e0692af-0537-4ea5-93b5-67eec19dde00" />
+7.Finally, switch to the drawing or design view and change the orientation of the sketch to the ISO standard view. This helps to display the drawing in a clear and proper view for further design work.
+<img width="362" height="387" alt="image" src="https://github.com/user-attachments/assets/5c3beebc-a596-401e-ae3d-b33c2908c0f1" />
 
-Step 4: Connect Tangent Lines & Fillets
-1. Outer Straight Tangents: Draw straight line segments tangent to the outer arcs connecting:
-Top-left arc (R21) to middle-left arc (R20).
-Bottom-left arc (R21) to middle-left arc (R20).
-Top-right arc (R21) to middle-right arc (R20).
-Bottom-right arc (R21) to middle-right arc (R20).
-2. Top & Bottom Inner Fillets:
-Create Internal tangent fillets of radius R20 connecting the top-left arc (R21) and top-right arc (R21), resting smoothly against the central R40 boundary.
-Create identical R20 internal fillets at the bottom connecting the bottom-left arc (R21) and bottom-right arc (R21).
-Step 5: Final Cleanup & Dimensioning
-1. Trim all overlapping construction geometry to leave a clean outer boundary and inner features.
-2. Apply centerlines, dimensions, hatch/shading, and radius annotations matching the technical drawing.
+8.Fit/zoom out so the entire 2D sketch and its dimension callouts are clearly visible, then capture a screenshot for yourreport.
+ <img width="971" height="759" alt="Screenshot 2026-10-20 112353" src="https://github.com/user-attachments/assets/aeb87029-7380-47a9-adc5-60bdfd715b0c" />
  
+9.Save the Autodesk Fusion file so the finalized sketch is ready for your lab/experiment documentation.
+<img width="727" height="410" alt="image" src="https://github.com/user-attachments/assets/d9bc5fe4-a23e-4d6d-ba71-1a2b2868ef47" />
+<img width="937" height="566" alt="image" src="https://github.com/user-attachments/assets/528e8307-3386-4ad7-9e1f-89846729a498" />
+
+10.After completing the sketch, verify that the drawing is properly displayed and the required dimensions are visible. Make sure the sketch is clear and save the final work for future reference.
+
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="971" height="759" alt="Screenshot 2026-10-20 112353" src="https://github.com/user-attachments/assets/aeb87029-7380-47a9-adc5-60bdfd715b0c" />
-  <img width="1023" height="710" alt="Screenshot 2026-10-20 130711" src="https://github.com/user-attachments/assets/fe0fe6d0-d28b-4336-b03e-1fcb7dd93636" />
+<img width="649" height="482" alt="WhatsApp Image 2026-11-15 at 8 43 59 PM" src="https://github.com/user-attachments/assets/34f38711-fe86-40bb-96dc-e960855a0aae" />
+<img width="1023" height="710" alt="Screenshot 2026-10-20 130711" src="https://github.com/user-attachments/assets/fe0fe6d0-d28b-4336-b03e-1fcb7dd93636" />
+
 
  ## RESULT
- Thus, the given 2D sketch was successfully designed and drafted using Autodesk Fusion 360 software. The required arcs, internal fillets, and connecting curves were created with the specified dimensions and radii. All overlapping construction geometries were trimmed to obtain a clean and accurate final sketch. Centerlines, dimensions, radius annotations, and shading were also applied to improve the clarity and appearance of the drawing.
-
-Finally, the completed sketch was checked for proper alignment, accuracy, and dimensional consistency. Hence, the given 2D sketch was successfully completed using Fusion 360.
-<img width="649" height="482" alt="WhatsApp Image 2026-11-15 at 8 43 59 PM" src="https://github.com/user-attachments/assets/34f38711-fe86-40bb-96dc-e960855a0aae" />
+Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
